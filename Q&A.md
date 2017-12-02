@@ -1,4 +1,3 @@
-Q&A:
 Q1: What is the purpose of `var inStateOfPlayForGestureControl`?
 
 A1: Twofold:
